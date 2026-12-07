@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "city": "warsaw",
+  "period": "2026-11",
+  "collected_at": "2026-12-07T16:56:38.781888+00:00",
+  "sources": [
+    {
+      "source_id": "fx_pln_ecb",
+      "item": "fx",
+      "status": "ok",
+      "detail": "",
+      "records": [
+        {
+          "city": "all",
+          "item": "fx",
+          "category": "context",
+          "value": 4.425304761904762,
+          "unit": "PLN/EUR",
+          "currency": "PLN",
+          "tiers": [],
+          "valid_from": "2026-11-01",
+          "valid_to": null,
+          "source": {
+            "kind": "official",
+            "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.PLN.EUR.SP00.A?startPeriod=2026-11&endPeriod=2026-11&format=csvdata",
+            "fetched_at": "2026-12-07T16:57:13.762745Z",
+            "name": "ECB"
+          },
+          "method": "api",
+          "reliability": "official",
+          "note": "ECB monthly average"
+        }
+      ]
+    }
+  ],
+  "acting": {},
+  "listings": []
+}

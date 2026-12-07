@@ -70,6 +70,13 @@
       "rub_per_eur": 92.8591,
       "source_url": "https://www.cba.am/",
       "source_name": "Центральный банк Армении"
+    },
+    {
+      "month": "2026-11",
+      "amd_per_eur": 398.7448,
+      "rub_per_eur": 90.8476,
+      "source_url": "https://www.cba.am/",
+      "source_name": "Центральный банк Армении"
     }
   ]
 }

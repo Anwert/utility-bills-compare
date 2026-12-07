@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "city": "yerevan",
-  "period": "2026-10",
+  "period": "2026-11",
   "houses": [
     {
       "id": "real-estate-415249",
@@ -39,10 +39,10 @@
       "housing_fees": [],
       "listing_url": "https://www.real-estate.am/en/prp/apartment/buy/yerevan/center/antarayin-street/2-room/427650",
       "address": "Antarayin street, Center, Yerevan",
-      "latitude": 40.195507,
-      "longitude": 44.51308,
+      "latitude": 40.195244,
+      "longitude": 44.513517,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
       "note": ""
     }
   ],

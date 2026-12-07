@@ -42,7 +42,15 @@
       "example": false
     },
     {
+      "path": "yerevan-2026-11.json",
+      "example": false
+    },
+    {
       "path": "tbilisi-2026-10.json",
+      "example": false
+    },
+    {
+      "path": "tbilisi-2026-11.json",
       "example": false
     },
     {
@@ -50,7 +58,15 @@
       "example": false
     },
     {
+      "path": "belgrade-2026-11.json",
+      "example": false
+    },
+    {
       "path": "warsaw-2026-10.json",
+      "example": false
+    },
+    {
+      "path": "warsaw-2026-11.json",
       "example": false
     },
     {
@@ -58,7 +74,15 @@
       "example": false
     },
     {
+      "path": "lisbon-2026-11.json",
+      "example": false
+    },
+    {
       "path": "berlin-2026-10.json",
+      "example": false
+    },
+    {
+      "path": "berlin-2026-11.json",
       "example": false
     }
   ]

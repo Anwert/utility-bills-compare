@@ -18,14 +18,14 @@
           "source": {
             "kind": "official",
             "url": "https://www.arlis.am/hy/acts/219208",
-            "fetched_at": "2026-11-25T08:04:35.606110Z",
+            "fetched_at": "2026-12-07T16:57:15.214894Z",
             "name": "yerevan_maintenance_arlis"
           },
           "method": "regex",
           "reliability": "official",
           "note": "25 AMD за м² жилья в месяц — решение Совета старейшин Еревана о местных платежах на 2026 год, пункт 22. Это ставка домов под управлением мэрии, то есть минимум: в домах с другим управляющим, а это большинство новостроек, обычно платят больше."
         },
-        "period": "2026-10",
+        "period": "2026-11",
         "source_id": "yerevan_maintenance_arlis",
         "pending_record": null,
         "pending_period": null,
@@ -34,7 +34,7 @@
         "pending_others": [],
         "jump_period": null
       },
-      "checked": "2026-10",
+      "checked": "2026-11",
       "stale": false,
       "note": "",
       "history": [
@@ -101,14 +101,14 @@
           "source": {
             "kind": "official",
             "url": "https://www.psrc.am/uploads/files/%D4%B7%D5%AC%D5%A5%D5%AF%D5%BF%D6%80%D5%A1%D5%AF%D5%A1%D5%B6%20%D4%B7%D5%B6%D5%A5%D6%80%D5%A3%D5%AB%D5%A1/%D5%8D%D5%A1%D5%AF%D5%A1%D5%A3%D5%B6%D5%A5%D6%80/2025/Sakagner.pdf",
-            "fetched_at": "2026-11-25T02:44:36.185475Z",
+            "fetched_at": "2026-12-07T16:57:23.626249Z",
             "name": "yerevan_electricity_psrc"
           },
           "method": "regex",
           "reliability": "official",
           "note": "Дневной тариф для населения, AMD за кВт·ч с НДС: 46,48 при расходе до 200 кВт·ч в месяц, 48,48 при 201–400, 53,48 выше 400. Весь расход посчитан по дневной цене: какая его часть приходится на ночь, неизвестно. Действует с 01.02.2022: решение КРОУ 478-Н от 29.12.2021 с изменениями 466-Н от 30.12.2025."
         },
-        "period": "2026-10",
+        "period": "2026-11",
         "source_id": "yerevan_electricity_psrc",
         "pending_record": null,
         "pending_period": null,
@@ -117,7 +117,7 @@
         "pending_others": [],
         "jump_period": null
       },
-      "checked": "2026-10",
+      "checked": "2026-11",
       "stale": false,
       "note": "",
       "history": [
@@ -200,9 +200,9 @@
         "pending_others": [],
         "jump_period": null
       },
-      "checked": "2026-10",
-      "stale": false,
-      "note": "",
+      "checked": "2026-11",
+      "stale": true,
+      "note": "источники не отдали данные, показано прошлое значение",
       "history": [
         {
           "period": "2026-10",
@@ -248,14 +248,14 @@
           "source": {
             "kind": "official",
             "url": "https://www.psrc.am/uploads/files/%D5%8B%D5%B8%D6%82%D6%80/2026/07-01-26/ed7237be2e8caac682d9207afc87ff938aecf2001ab7b3ef40906b217165a563.pdf",
-            "fetched_at": "2026-11-25T02:44:46.137647Z",
+            "fetched_at": "2026-12-07T16:58:01.562741Z",
             "name": "yerevan_water_last_official"
           },
           "method": "regex",
           "reliability": "official",
           "note": "170,36 AMD за м³ с НДС — питьевая вода, обычные абоненты. Цифра переписана вручную со скана решения КРОУ 397-Н от 26.11.2025."
         },
-        "period": "2026-10",
+        "period": "2026-11",
         "source_id": "yerevan_water_last_official",
         "pending_record": null,
         "pending_period": null,
@@ -264,7 +264,7 @@
         "pending_others": [],
         "jump_period": null
       },
-      "checked": "2026-10",
+      "checked": "2026-11",
       "stale": false,
       "note": "",
       "history": [
@@ -312,14 +312,14 @@
           "source": {
             "kind": "official",
             "url": "https://www.psrc.am/uploads/files/%D5%8B%D5%B8%D6%82%D6%80/2026/07-01-26/ed7237be2e8caac682d9207afc87ff938aecf2001ab7b3ef40906b217165a563.pdf",
-            "fetched_at": "2026-11-25T02:44:46.137941Z",
+            "fetched_at": "2026-12-07T16:58:01.563009Z",
             "name": "yerevan_sewage_last_official"
           },
           "method": "regex",
           "reliability": "official",
           "note": "30,06 AMD за м³ с НДС — водоотведение, обычные абоненты. Цифра переписана вручную со скана решения КРОУ 397-Н от 26.11.2025."
         },
-        "period": "2026-10",
+        "period": "2026-11",
         "source_id": "yerevan_sewage_last_official",
         "pending_record": null,
         "pending_period": null,
@@ -328,7 +328,7 @@
         "pending_others": [],
         "jump_period": null
       },
-      "checked": "2026-10",
+      "checked": "2026-11",
       "stale": false,
       "note": "",
       "history": [
@@ -376,14 +376,14 @@
           "source": {
             "kind": "official",
             "url": "https://www.arlis.am/hy/acts/219208",
-            "fetched_at": "2026-11-25T02:44:47.671227Z",
+            "fetched_at": "2026-12-07T16:58:03.029027Z",
             "name": "yerevan_waste_arlis"
           },
           "method": "regex",
           "reliability": "official",
           "note": "13 AMD за м² жилья в месяц — решение Совета старейшин Еревана о местных платежах на 2026 год, пункт 20. Периода в решении нет, плата считается помесячно по закону о вывозе мусора HO-237-N (статьи 15 и 18)."
         },
-        "period": "2026-10",
+        "period": "2026-11",
         "source_id": "yerevan_waste_arlis",
         "pending_record": null,
         "pending_period": null,
@@ -392,7 +392,7 @@
         "pending_others": [],
         "jump_period": null
       },
-      "checked": "2026-10",
+      "checked": "2026-11",
       "stale": false,
       "note": "",
       "history": [
